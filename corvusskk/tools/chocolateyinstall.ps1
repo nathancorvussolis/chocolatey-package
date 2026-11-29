@@ -1,7 +1,7 @@
 ﻿$packageName = 'CorvusSKK'
 $installerType = 'exe'
-$url = 'https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.4/corvusskk-3.3.4.exe'
-$checksum = 'F2E8F204E7CEE3551C5A5CF2681C86CBB18E5CADBF600F16518F4A3AD35AA820'
+$url = 'https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.5/corvusskk-3.3.5.exe'
+$checksum = '7E22FDBCAE55A3EC08C01901B6C60776E3E6D20AF9D5F02A6F35DAB638F7CFFC'
 $checksumType = 'sha256'
 $silentArgs = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART'
 $validExitCodes = @(0)
